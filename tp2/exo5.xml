@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<agenda>
+    <personne>
+    <nom>Sy</nom>
+    <prenom>Sira</prenom>
+    <telephone>770728219</telephone>
+    <adresse>
+        <rue>Angle26</rue>
+        <codepostal>13000</codepostal>
+        <ville>Dakar</ville>
+    </adresse>
+    </personne>
+
+    <personne>
+    <nom>Sarr</nom>
+    <prenom>katy</prenom>
+    <telephone>770728219</telephone>
+    <adresse>
+        <rue>unite21</rue>
+        <codepostal>14000</codepostal>
+        <ville>Mbour</ville>
+    </adresse>
+    </personne>
+</agenda>

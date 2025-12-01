@@ -1,0 +1,58 @@
+document.getElementById('contactForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  const errors = [];
+
+  // Validation du nom
+  const name = document.getElementById('name').value.trim();
+  if (!name) errors.push('Le nom est requis.');
+
+  // Validation de l'email
+  const email = document.getElementById('email').value.trim();
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!email || !emailRegex.test(email)) {
+    errors.push('L\'adresse email est invalide.');
+  }
+
+  // Validation du message
+  const message = document.getElementById('message').value.trim();
+  if (!message) errors.push('Le message est requis.');
+
+  // Affichage des erreurs ou génération de la page
+  const errorMessagesDiv = document.getElementById('errorMessages');
+  errorMessagesDiv.innerHTML = '';
+  if (errors.length > 0) {
+    errors.forEach(error => {
+      const p = document.createElement('p');
+      p.textContent = error;
+      errorMessagesDiv.appendChild(p);
+    });
+  } else {
+    generateConfirmationPage(name, email, message);
+  }
+});
+
+function generateConfirmationPage(name, email, message) {
+  const htmlContent = `
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="UTF-8">
+      <title>Confirmation de soumission</title>
+      <style>
+        @import url('http://www.truedoc.com/your-font.css');
+        h1 {
+          font-family: 'YourFont', sans-serif;
+        }
+      </style>
+    </head>
+    <body>
+      <h1>Merci pour votre message, ${name}!</h1>
+      <p><strong>Email:</strong> ${email}</p>
+      <p><strong>Message:</strong> ${message}</p>
+    </body>
+    </html>
+  `;
+  document.open();
+  document.write(htmlContent);
+  document.close();
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+
+<répertoire> 
+  <catégorie nom="1-perso" > 
+    <contact nom="desvignes" prénom="nicole"> 
+      <bureau téléphone="0234542312" adresse="2 rue de l'espoir 44566 Chignole"/> 
+      <maison téléphone="0870754566" adresse="2 rue de l'espoir 44566 Chignole"/> 
+    </contact> 
+    <contact nom="fonteau" prénom="jérémie"> 
+      <maison téléphone="0445879044" adresse="6bis avenue Jean Charcot 65322 St Mazan"/> 
+      <bureau téléphone="0465345622" adresse="54 bd de la liberté 65444 jalibert"> 
+         Batiment 6, Porte 5, Bureau 304 
+      </bureau>
+    </contact> 
+  </catégorie> 
+  <catégorie nom="2-travail"> 
+    <contact nom="martin" prénom="paul"> 
+      <bureau téléphone="0245664442" adresse="5 rue de l'épine 45665 Astorie"  
+                                   courriel="paul.martin@gmail.com" fax="0245664412"/> 
+    </contact> 
+    </catégorie> 
+    <catégorie nom="batiset" prénom="raymond"> 
+      <maison téléphone="0248666445" adresse="5 rue de l'épine 45665 Astorie" 
+                                     courriel="rbatisset@free.fr"/> 
+<contact nom="fonteau" prénom="paul"> 
+      <bureau téléphone="0245678966" adresse="34 chemin de la fraise 56789 Ghéno" 
+                                     email="paul-fonteau@yahoo.fr"/> 
+      <maison téléphone="0256780032" adresse="11 rue du petit plaisir 56888 Trigonet"/> 
+    </contact> 
+  </catégorie> 
+</répertoire> 
